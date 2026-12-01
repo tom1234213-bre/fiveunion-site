@@ -1,0 +1,19 @@
+{
+  "ordre": 40,
+  "id": "latitude-7430",
+  "cat": "portables",
+  "marque": "Dell",
+  "modele": "Latitude 7430",
+  "cpu": "Intel Core i7-1265U",
+  "ram": 32,
+  "ssd": 512,
+  "ecran": "14\" Full HD",
+  "os": "Windows 11 Pro",
+  "prix": 649,
+  "neuf": 1590,
+  "stock": 14,
+  "usage": [
+    "Développement",
+    "Direction"
+  ]
+}

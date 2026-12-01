@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fiveunion.fr/sitemap.xml

@@ -1,0 +1,19 @@
+{
+  "ordre": 160,
+  "id": "ipad-9",
+  "cat": "tablettes",
+  "marque": "Apple",
+  "modele": "iPad 10,2\" (9e gén.)",
+  "cpu": "A13 Bionic",
+  "ram": null,
+  "ssd": 64,
+  "ecran": "10,2\" Retina",
+  "os": "iPadOS",
+  "prix": 229,
+  "neuf": 375,
+  "stock": 46,
+  "usage": [
+    "Accueil",
+    "Terrain"
+  ]
+}

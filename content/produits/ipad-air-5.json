@@ -1,0 +1,19 @@
+{
+  "ordre": 150,
+  "id": "ipad-air-5",
+  "cat": "tablettes",
+  "marque": "Apple",
+  "modele": "iPad Air 5",
+  "cpu": "Apple M1",
+  "ram": null,
+  "ssd": 64,
+  "ecran": "10,9\" Liquid Retina",
+  "os": "iPadOS",
+  "prix": 389,
+  "neuf": 640,
+  "stock": 19,
+  "usage": [
+    "Terrain",
+    "Accueil"
+  ]
+}

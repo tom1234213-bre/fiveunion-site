@@ -1,0 +1,18 @@
+{
+  "ordre": 110,
+  "id": "p2422h",
+  "cat": "ecrans",
+  "marque": "Dell",
+  "modele": "P2422H 24\"",
+  "cpu": null,
+  "ram": null,
+  "ssd": null,
+  "ecran": "24\" Full HD IPS",
+  "os": null,
+  "prix": 109,
+  "neuf": 215,
+  "stock": 120,
+  "usage": [
+    "Bureautique"
+  ]
+}

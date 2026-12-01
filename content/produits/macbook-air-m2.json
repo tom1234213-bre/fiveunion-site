@@ -1,0 +1,19 @@
+{
+  "ordre": 70,
+  "id": "macbook-air-m2",
+  "cat": "mac",
+  "marque": "Apple",
+  "modele": "MacBook Air 13\" M2",
+  "cpu": "Apple M2, 8 cœurs",
+  "ram": 8,
+  "ssd": 256,
+  "ecran": "13,6\" Liquid Retina",
+  "os": "macOS",
+  "prix": 699,
+  "neuf": 1040,
+  "stock": 26,
+  "usage": [
+    "Bureautique",
+    "Mobilité"
+  ]
+}

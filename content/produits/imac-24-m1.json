@@ -1,0 +1,19 @@
+{
+  "ordre": 100,
+  "id": "imac-24-m1",
+  "cat": "fixes",
+  "marque": "Apple",
+  "modele": "iMac 24\" M1",
+  "cpu": "Apple M1, 8 cœurs",
+  "ram": 8,
+  "ssd": 256,
+  "ecran": "24\" Retina 4,5K",
+  "os": "macOS",
+  "prix": 749,
+  "neuf": 1250,
+  "stock": 11,
+  "usage": [
+    "Accueil",
+    "Création"
+  ]
+}

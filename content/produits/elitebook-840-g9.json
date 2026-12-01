@@ -1,0 +1,19 @@
+{
+  "ordre": 30,
+  "id": "elitebook-840-g9",
+  "cat": "portables",
+  "marque": "HP",
+  "modele": "EliteBook 840 G9",
+  "cpu": "Intel Core i7-1265U",
+  "ram": 16,
+  "ssd": 512,
+  "ecran": "14\" WUXGA",
+  "os": "Windows 11 Pro",
+  "prix": 579,
+  "neuf": 1390,
+  "stock": 21,
+  "usage": [
+    "Bureautique",
+    "Direction"
+  ]
+}

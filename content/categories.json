@@ -1,0 +1,52 @@
+{
+  "categories": [
+    {
+      "id": "portables",
+      "nom": "PC portables",
+      "court": "Portables",
+      "img": "p-laptop.webp",
+      "teinte": "mint",
+      "accroche": "Latitude, ThinkPad, EliteBook : les séries pro qui tiennent cinq ans."
+    },
+    {
+      "id": "mac",
+      "nom": "MacBook",
+      "court": "MacBook",
+      "img": "p-macbook.webp",
+      "teinte": "lilac",
+      "accroche": "Puces Apple, autonomie d’une journée, gérables dans votre MDM."
+    },
+    {
+      "id": "fixes",
+      "nom": "Postes fixes",
+      "court": "Fixes",
+      "img": "p-imac.webp",
+      "teinte": "cream",
+      "accroche": "Pour l’accueil, la compta, l’atelier : un poste qui ne bouge pas."
+    },
+    {
+      "id": "ecrans",
+      "nom": "Écrans",
+      "court": "Écrans",
+      "img": "p-monitor.webp",
+      "teinte": "butter",
+      "accroche": "Du 24 pouces de bureau au 34 pouces incurvé, testés pixel par pixel."
+    },
+    {
+      "id": "smartphones",
+      "nom": "Smartphones",
+      "court": "Smartphones",
+      "img": "p-phone.webp",
+      "teinte": "aqua",
+      "accroche": "Des flottes mobiles prêtes à enrôler, batterie contrôlée."
+    },
+    {
+      "id": "tablettes",
+      "nom": "Tablettes",
+      "court": "Tablettes",
+      "img": "p-tablet.webp",
+      "teinte": "mint",
+      "accroche": "Caisse, terrain, salle de réunion : la tablette qui suit."
+    }
+  ]
+}

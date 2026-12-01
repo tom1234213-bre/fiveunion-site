@@ -1,0 +1,19 @@
+{
+  "ordre": 10,
+  "id": "latitude-5440",
+  "cat": "portables",
+  "marque": "Dell",
+  "modele": "Latitude 5440",
+  "cpu": "Intel Core i5-1345U",
+  "ram": 16,
+  "ssd": 512,
+  "ecran": "14\" Full HD",
+  "os": "Windows 11 Pro",
+  "prix": 489,
+  "neuf": 1150,
+  "stock": 38,
+  "usage": [
+    "Bureautique",
+    "Mobilité"
+  ]
+}

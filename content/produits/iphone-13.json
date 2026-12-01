@@ -1,0 +1,19 @@
+{
+  "ordre": 130,
+  "id": "iphone-13",
+  "cat": "smartphones",
+  "marque": "Apple",
+  "modele": "iPhone 13",
+  "cpu": "A15 Bionic",
+  "ram": null,
+  "ssd": 128,
+  "ecran": "6,1\" OLED",
+  "os": "iOS",
+  "prix": 359,
+  "neuf": 690,
+  "stock": 73,
+  "usage": [
+    "Terrain",
+    "Mobilité"
+  ]
+}

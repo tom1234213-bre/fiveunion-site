@@ -1,0 +1,19 @@
+{
+  "ordre": 90,
+  "id": "macbook-pro-14-m1pro",
+  "cat": "mac",
+  "marque": "Apple",
+  "modele": "MacBook Pro 14\" M1 Pro",
+  "cpu": "Apple M1 Pro, 10 cœurs",
+  "ram": 16,
+  "ssd": 512,
+  "ecran": "14,2\" Liquid Retina XDR",
+  "os": "macOS",
+  "prix": 1090,
+  "neuf": 2075,
+  "stock": 12,
+  "usage": [
+    "Création",
+    "Développement"
+  ]
+}

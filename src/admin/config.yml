@@ -1,0 +1,81 @@
+# Configuration du CMS Five Union (Sveltia CMS)
+backend:
+  name: github
+  repo: tom1234213-bre/fiveunion-site
+  branch: main
+  # Connexion « Se connecter avec GitHub » via les fonctions /api/auth et /api/callback du projet Vercel
+  base_url: https://fiveunion-site.vercel.app
+  auth_endpoint: api/auth
+  auth_methods: [oauth]
+
+# Chaque modification crée une demande de validation (pull request) : rien n'est mis en ligne sans approbation.
+publish_mode: editorial_workflow
+
+locale: fr
+site_url: https://fiveunion-site.vercel.app
+display_url: https://fiveunion-site.vercel.app
+
+media_folder: /src/img/produits
+public_folder: /img/produits
+
+collections:
+  - name: produits
+    label: Produits
+    label_singular: Produit
+    description: Catalogue de matériel reconditionné. Chaque produit génère automatiquement sa fiche, sa carte dans le catalogue et son entrée dans le sitemap.
+    folder: content/produits
+    format: json
+    extension: json
+    identifier_field: modele
+    slug: "{{fields.id}}"
+    create: true
+    delete: true
+    summary: "{{marque}} {{modele}} · {{prix}} € HT · stock {{stock}}"
+    sortable_fields: [ordre, marque, modele, prix, stock]
+    view_filters:
+      - { label: Portables, field: cat, pattern: portables }
+      - { label: MacBook, field: cat, pattern: mac }
+      - { label: Fixes, field: cat, pattern: fixes }
+      - { label: Écrans, field: cat, pattern: ecrans }
+      - { label: Smartphones, field: cat, pattern: smartphones }
+      - { label: Tablettes, field: cat, pattern: tablettes }
+    fields:
+      - name: id
+        label: Identifiant (adresse de la page)
+        widget: string
+        hint: "Minuscules, chiffres et tirets uniquement, ex. : latitude-5440. Devient l'adresse fiveunion.fr/produits/latitude-5440. Ne plus le modifier une fois publié."
+        pattern: ["^[a-z0-9]+(-[a-z0-9]+)*$", "Uniquement des minuscules, des chiffres et des tirets (ex. : macbook-air-m2)"]
+      - { name: actif, label: Visible sur le site, widget: boolean, default: true, hint: "Décocher pour masquer le produit sans le supprimer." }
+      - { name: ordre, label: Ordre d'affichage, widget: number, value_type: int, default: 500, min: 0, max: 100000, hint: "Plus petit = affiché en premier." }
+      - name: cat
+        label: Catégorie
+        widget: select
+        options:
+          - { label: PC portables, value: portables }
+          - { label: MacBook, value: mac }
+          - { label: Postes fixes, value: fixes }
+          - { label: Écrans, value: ecrans }
+          - { label: Smartphones, value: smartphones }
+          - { label: Tablettes, value: tablettes }
+      - { name: marque, label: Marque, widget: string, hint: "Ex. : Dell, Apple, Lenovo" }
+      - { name: modele, label: Modèle, widget: string, hint: "Ex. : Latitude 5440" }
+      - { name: prix, label: Prix HT (€), widget: number, value_type: int, min: 1, max: 100000 }
+      - { name: neuf, label: Prix neuf HT (€), widget: number, value_type: int, min: 1, max: 100000, hint: "Sert à calculer le pourcentage d'économie. Doit être supérieur au prix HT." }
+      - { name: stock, label: Quantité en stock, widget: number, value_type: int, min: 0, max: 100000 }
+      - { name: cpu, label: Processeur, widget: string, required: false }
+      - { name: ram, label: Mémoire (Go), widget: number, value_type: int, min: 0, max: 1024, required: false }
+      - { name: ssd, label: Stockage (Go), widget: number, value_type: int, min: 0, max: 100000, required: false }
+      - { name: ecran, label: Écran, widget: string, required: false, hint: "Ex. : 14\" Full HD" }
+      - { name: os, label: Système, widget: string, required: false, hint: "Ex. : Windows 11 Pro, macOS, iOS" }
+      - name: usage
+        label: Idéal pour
+        widget: select
+        multiple: true
+        required: false
+        options: [Bureautique, Mobilité, Direction, Développement, Création, Accueil, Terrain]
+      - name: image
+        label: Photo du produit
+        widget: image
+        required: false
+        accept: image/webp,image/png,image/jpeg
+        hint: "Facultatif. Sans photo, l'image de la catégorie est utilisée. Format WebP conseillé, nom de fichier sans espaces."

@@ -1,0 +1,19 @@
+{
+  "ordre": 120,
+  "id": "ecran-34-incurve",
+  "cat": "ecrans",
+  "marque": "LG",
+  "modele": "UltraWide 34\" incurvé",
+  "cpu": null,
+  "ram": null,
+  "ssd": null,
+  "ecran": "34\" WQHD incurvé",
+  "os": null,
+  "prix": 249,
+  "neuf": 520,
+  "stock": 17,
+  "usage": [
+    "Création",
+    "Développement"
+  ]
+}

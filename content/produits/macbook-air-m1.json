@@ -1,0 +1,18 @@
+{
+  "ordre": 80,
+  "id": "macbook-air-m1",
+  "cat": "mac",
+  "marque": "Apple",
+  "modele": "MacBook Air 13\" M1",
+  "cpu": "Apple M1, 8 cœurs",
+  "ram": 8,
+  "ssd": 256,
+  "ecran": "13,3\" Retina",
+  "os": "macOS",
+  "prix": 529,
+  "neuf": 920,
+  "stock": 41,
+  "usage": [
+    "Bureautique"
+  ]
+}

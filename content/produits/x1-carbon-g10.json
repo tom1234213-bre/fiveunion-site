@@ -1,0 +1,19 @@
+{
+  "ordre": 50,
+  "id": "x1-carbon-g10",
+  "cat": "portables",
+  "marque": "Lenovo",
+  "modele": "ThinkPad X1 Carbon Gen 10",
+  "cpu": "Intel Core i7-1265U",
+  "ram": 16,
+  "ssd": 512,
+  "ecran": "14\" WUXGA",
+  "os": "Windows 11 Pro",
+  "prix": 789,
+  "neuf": 1990,
+  "stock": 9,
+  "usage": [
+    "Direction",
+    "Mobilité"
+  ]
+}

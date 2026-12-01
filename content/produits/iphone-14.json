@@ -1,0 +1,19 @@
+{
+  "ordre": 140,
+  "id": "iphone-14",
+  "cat": "smartphones",
+  "marque": "Apple",
+  "modele": "iPhone 14",
+  "cpu": "A15 Bionic",
+  "ram": null,
+  "ssd": 128,
+  "ecran": "6,1\" OLED",
+  "os": "iOS",
+  "prix": 449,
+  "neuf": 790,
+  "stock": 34,
+  "usage": [
+    "Terrain",
+    "Direction"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "ordre": 60,
+  "id": "probook-450-g9",
+  "cat": "portables",
+  "marque": "HP",
+  "modele": "ProBook 450 G9",
+  "cpu": "Intel Core i5-1235U",
+  "ram": 8,
+  "ssd": 256,
+  "ecran": "15,6\" Full HD",
+  "os": "Windows 11 Pro",
+  "prix": 349,
+  "neuf": 820,
+  "stock": 64,
+  "usage": [
+    "Bureautique"
+  ]
+}

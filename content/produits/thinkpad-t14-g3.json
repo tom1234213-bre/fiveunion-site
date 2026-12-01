@@ -1,0 +1,19 @@
+{
+  "ordre": 20,
+  "id": "thinkpad-t14-g3",
+  "cat": "portables",
+  "marque": "Lenovo",
+  "modele": "ThinkPad T14 Gen 3",
+  "cpu": "Intel Core i5-1245U",
+  "ram": 16,
+  "ssd": 256,
+  "ecran": "14\" Full HD",
+  "os": "Windows 11 Pro",
+  "prix": 449,
+  "neuf": 1090,
+  "stock": 52,
+  "usage": [
+    "Bureautique",
+    "Mobilité"
+  ]
+}
